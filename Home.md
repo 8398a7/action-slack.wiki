@@ -1,5 +1,7 @@
 Welcome to the action-slack wiki!
 
+`ACTIONS_STEP_DEBUG: true`
+
 dump github.context
 
 ```json
