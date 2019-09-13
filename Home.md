@@ -1,5 +1,7 @@
 Welcome to the action-slack wiki!
 
+refs: https://help.github.com/en/articles/contexts-and-expression-syntax-for-github-actions
+
 `ACTIONS_STEP_DEBUG: true`
 
 dump github.context
